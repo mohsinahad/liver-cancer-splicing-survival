@@ -21,6 +21,18 @@ Hepatocellular carcinoma (HCC) RNA is heavily alternatively spliced, but which s
 - **18 survival-defining genes** at coordinate resolution; **8 of them — including FN1 and CEACAM1 — are prognostic through isoform switch alone**, with no expression change.
 - **FN1**: the survival-linked exon is the **IIICS/V oncofetal-fibronectin cassette** (192 bp, in-frame; higher inclusion → worse OS) — an uncrowded splice-switching-ASO target hypothesis.
 
+## Impact — from dependency to independence
+
+![From dependency to independence — a wet-lab PI runs the whole study herself, in days](figures/fig_dependency_independence.png)
+
+This is normally a multi-person, multi-month effort: a bioinformatician to process the RNA-seq, a splicing specialist to run SUPPA2/LeafCutter, a biostatistician for the survival models, plus data-access and integration work — a serial chain where most of the calendar time is spent *waiting between handoffs*. Here a single wet-lab PI ran the entire study end-to-end. Three things changed:
+
+- **Faster** — months of queues and handoffs collapsed into days; one person, start to finish.
+- **Bolder** — two independent splicing pipelines cross-checked (90 concordant genes, p=1.9×10⁻¹³), a false lead caught and corrected (USO1, re-run at coordinate resolution), and two-cohort protein-level validation. Rigor a lone PI normally can't reach without a team.
+- **Hers** — the domain expertise was always the scientist's own (cancer biology and RNA splicing). What changed is that acting on it no longer required a bioinformatics, splicing-methods, or biostatistics team. This is analysis she would not have taken on alone before.
+
+*The traditional timeline is an estimate of elapsed calendar time — dominated by hiring, queuing and handoff latency, not compute. The Claude Science timeline is actual working time across sessions. Illustrative, not a benchmarked measurement.*
+
 ## Repository layout
 
 ```

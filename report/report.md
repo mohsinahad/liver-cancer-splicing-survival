@@ -19,6 +19,22 @@ This analysis links **alternative-splicing profiles** to **matched protein abund
 
 ---
 
+## 1b. Impact — from dependency to independence
+
+![From dependency to independence — a wet-lab PI runs the whole study herself, in days](../figures/fig_dependency_independence.png)
+
+The scientific result above is only half the story. The other half is *who produced it, and how fast*. A multi-cohort, dual-pipeline proteogenomic-plus-survival study like this one is normally a multi-person, multi-month undertaking: a bioinformatician to process the RNA-seq, a splicing-methods specialist to run SUPPA2 and LeafCutter, a biostatistician for the survival modeling, plus data-access and integration effort — a serial chain in which most of the *calendar* time is spent waiting between handoffs, not computing.
+
+Here, a single wet-lab principal investigator ran the entire study end-to-end. Three things changed:
+
+- **Faster** — months of queues and handoffs collapsed into days; one person, start to finish.
+- **Bolder** — two independent splicing pipelines cross-checked (90 concordant genes, p = 1.9×10⁻¹³), a false lead caught and corrected (USO1, re-run at coordinate resolution), and two-cohort protein-level validation. This is rigor a lone PI normally cannot reach without a team.
+- **Hers** — the domain expertise was always the scientist's own: cancer biology and RNA splicing. That expertise is what steered the splicing-first design and the reading of the FN1 IIICS cassette. What changed is that *acting* on it no longer required a bioinformatics, splicing-methods, or biostatistics team. This is analysis she would not have taken on alone before.
+
+*The traditional timeline above is an estimate of elapsed calendar time — dominated by hiring, queuing, and handoff latency, not compute. The Claude Science timeline is the actual working time across sessions. It is illustrative, not a benchmarked measurement.*
+
+---
+
 ## 2. Dataset choice and provenance
 
 The request required a cancer dataset with **genomics, RNA, proteomics, and survival** data, publicly available, to link **splicing → proteome → survival**. No single liver cohort provides event-level splicing *and* a deep proteome *and* survival in the same patients, so the design combines two complementary cohorts.
